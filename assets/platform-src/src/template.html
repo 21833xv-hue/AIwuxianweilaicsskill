@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MATH VISION · 初中数学动态可视化教学平台</title>
+<style>
+/*@inline base.css*/
+</style>
+<style>
+/*@inline styles.css*/
+</style>
+</head>
+<body>
+<!--@inline icons.svg-->
+<div id="mv-shell">
+  <header class="mv-nav" id="mv-nav">
+    <button type="button" class="mv-brand" data-nav="home" aria-label="MATH VISION 返回首页">
+      <svg class="mv-logo-svg" viewBox="0 0 44 44" aria-hidden="true">
+        <defs><linearGradient id="mvlg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4D8DFF"/><stop offset="1" stop-color="#53D5D0"/></linearGradient></defs>
+        <rect x="1.5" y="1.5" width="41" height="41" rx="12" fill="url(#mvlg1)" fill-opacity="0.16" stroke="url(#mvlg1)" stroke-width="1.6"/>
+        <path d="M10 31 H35 M14 36 V8" stroke="#53D5D0" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+        <path d="M11 27 C18 27 22 12 34 11" fill="none" stroke="url(#mvlg1)" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="23" cy="18.5" r="3" fill="#F5F7FF"/>
+      </svg>
+      <span class="mv-brand-txt"><strong>MATH VISION</strong><small>初中数学动态可视化</small></span>
+    </button>
+    <nav class="mv-nav-links" id="mv-nav-links" aria-label="主导航">
+      <button type="button" class="mv-nav-link" data-nav="home">首页</button>
+      <button type="button" class="mv-nav-link" data-nav="textbook">教材中心</button>
+      <button type="button" class="mv-nav-link" data-nav="explore">动态可视化</button>
+      <button type="button" class="mv-nav-link" data-nav="design">教学设计</button>
+      <button type="button" class="mv-nav-link" data-nav="workbench">教师工作台</button>
+      <button type="button" class="mv-nav-link" data-nav="resources">资源中心</button>
+    </nav>
+    <div class="mv-nav-actions">
+      <button type="button" class="mv-icon-btn" id="mv-open-search" aria-label="全局搜索">
+        <svg viewBox="0 0 24 24" class="mv-ico" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 L20.5 20.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>全局搜索</span><kbd>Ctrl K</kbd>
+      </button>
+      <button type="button" class="mv-icon-btn" id="mv-open-favs" aria-label="收藏夹">
+        <svg viewBox="0 0 24 24" class="mv-ico" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.8-4.3 4.1 1 5.8L12 16.7 6.8 19.5l1-5.8-4.3-4.1 5.9-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span>收藏</span><b class="mv-count-pill" id="mv-fav-count">0</b>
+      </button>
+      <button type="button" class="mv-btn mv-btn-sm mv-btn-hero" data-nav="workbench">个人工作台</button>
+      <button type="button" class="mv-menu-btn" id="mv-menu-btn" aria-label="打开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mv-mobile-menu" id="mv-mobile-menu" hidden>
+      <button type="button" data-nav="home">首页</button>
+      <button type="button" data-nav="textbook">教材中心</button>
+      <button type="button" data-nav="explore">动态可视化</button>
+      <button type="button" data-nav="design">教学设计</button>
+      <button type="button" data-nav="workbench">教师工作台</button>
+      <button type="button" data-nav="resources">资源中心</button>
+      <button type="button" data-act="mobile-search">全局搜索</button>
+      <button type="button" data-act="mobile-favs">收藏夹</button>
+    </div>
+  </header>
+  <main id="mv-app" tabindex="-1"></main>
+</div>
+<div id="mv-course-root" hidden></div>
+<div id="mv-modal-root"></div>
+<div id="mv-toast-root" class="mv-toast-wrap" aria-live="polite"></div>
+
+<script>/*@inline canvas.js*/</script>
+<script>/*@inline components.js*/</script>
+<script>/*@inline instruments/geometry.js*/</script>
+<!--@mv-src-->
+</body>
+</html>
